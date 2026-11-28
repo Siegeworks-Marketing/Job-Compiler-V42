@@ -2,147 +2,157 @@
   "coalition-technologies": {
     "company_name": "Coalition Technologies",
     "score": 15,
-    "last_seen": "2026-11-28T15:14:06.533323Z"
+    "last_seen": "2026-11-28T23:28:26.922154Z"
   },
   "lemonio": {
     "company_name": "Lemon.io",
     "score": 15,
-    "last_seen": "2026-11-28T15:14:06.533326Z"
+    "last_seen": "2026-11-28T23:28:26.922157Z"
   },
   "gitlab": {
     "company_name": "GitLab",
-    "score": 14,
-    "last_seen": "2026-11-28T01:20:03.315807Z"
+    "score": 15,
+    "last_seen": "2026-11-28T23:28:26.922171Z"
   },
   "reddit": {
     "company_name": "Reddit",
-    "score": 14,
+    "score": 13,
     "last_seen": "2026-11-27T01:35:43.126685Z"
   },
   "airbnb": {
     "company_name": "Airbnb",
-    "score": 14,
+    "score": 13,
     "last_seen": "2026-11-27T01:35:43.126688Z"
   },
   "ping-identity": {
     "company_name": "Ping Identity",
-    "score": 14,
+    "score": 13,
     "last_seen": "2026-11-26T16:22:00.916331Z"
   },
   "dropbox": {
     "company_name": "Dropbox",
-    "score": 14,
+    "score": 13,
     "last_seen": "2026-11-27T16:00:58.409399Z"
   },
   "cribl": {
     "company_name": "Cribl",
-    "score": 14,
+    "score": 13,
     "last_seen": "2026-11-27T01:35:43.126686Z"
   },
   "everpure": {
     "company_name": "Everpure",
-    "score": 13,
+    "score": 12,
     "last_seen": "2026-11-27T01:35:43.126689Z"
   },
   "clover-health": {
     "company_name": "Clover Health",
-    "score": 12,
+    "score": 11,
     "last_seen": "2026-11-27T01:35:43.126690Z"
   },
   "abnormal": {
     "company_name": "Abnormal",
-    "score": 12,
+    "score": 11,
     "last_seen": "2026-11-26T01:37:24.501533Z"
   },
   "6sense": {
     "company_name": "6sense",
-    "score": 12,
+    "score": 11,
     "last_seen": "2026-11-27T01:35:43.126694Z"
   },
   "natera": {
     "company_name": "Natera",
-    "score": 12,
+    "score": 11,
     "last_seen": "2026-11-27T01:35:43.126693Z"
   },
   "keywords-intl1": {
     "company_name": "Keywords Intl1",
-    "score": 12,
+    "score": 11,
     "last_seen": "2026-11-27T01:35:43.126668Z"
+  },
+  "aethercore": {
+    "company_name": "AetherCore",
+    "score": 11,
+    "last_seen": "2026-11-28T23:28:26.922213Z"
   },
   "stripe": {
     "company_name": "Stripe",
-    "score": 10,
+    "score": 9,
     "last_seen": "2026-11-25T16:49:54.524333Z"
   },
   "bitwarden": {
     "company_name": "Bitwarden",
-    "score": 9,
+    "score": 8,
     "last_seen": "2026-11-26T01:37:24.501532Z"
   },
   "bjak": {
     "company_name": "BJAK",
-    "score": 9,
+    "score": 8,
     "last_seen": "2026-11-28T01:20:03.315761Z"
+  },
+  "silverback-strategies": {
+    "company_name": "Silverback Strategies",
+    "score": 8,
+    "last_seen": "2026-11-28T23:28:26.922205Z"
+  },
+  "saviynt": {
+    "company_name": "Saviynt",
+    "score": 8,
+    "last_seen": "2026-11-28T23:28:26.922207Z"
+  },
+  "veeva-systems": {
+    "company_name": "Veeva Systems",
+    "score": 8,
+    "last_seen": "2026-11-28T23:28:26.922202Z"
+  },
+  "jobgether": {
+    "company_name": "Jobgether",
+    "score": 8,
+    "last_seen": "2026-11-28T23:28:26.922212Z"
+  },
+  "samsara": {
+    "company_name": "Samsara",
+    "score": 8,
+    "last_seen": "2026-11-28T23:28:26.922174Z"
   },
   "bybit": {
     "company_name": "Bybit",
-    "score": 8,
+    "score": 7,
     "last_seen": "2026-11-25T02:04:36.872032Z"
   },
   "ura": {
     "company_name": "ÅURA",
-    "score": 8,
+    "score": 7,
     "last_seen": "2026-11-27T01:35:43.126691Z"
   },
   "grafana-labs": {
     "company_name": "Grafana Labs",
-    "score": 8,
+    "score": 7,
     "last_seen": "2026-11-28T15:14:06.533338Z"
+  },
+  "agiloft": {
+    "company_name": "agiloft",
+    "score": 7,
+    "last_seen": "2026-11-28T23:28:26.922200Z"
+  },
+  "welo-data": {
+    "company_name": "Welo Data",
+    "score": 7,
+    "last_seen": "2026-11-28T23:28:26.922209Z"
   },
   "elation-health": {
     "company_name": "Elation Health",
-    "score": 7,
+    "score": 6,
     "last_seen": "2026-11-28T01:20:03.315772Z"
   },
   "jamf": {
     "company_name": "Jamf",
-    "score": 7,
+    "score": 6,
     "last_seen": "2026-11-28T01:20:03.315773Z"
   },
   "welo-global": {
     "company_name": "Welo Global",
-    "score": 7,
+    "score": 6,
     "last_seen": "2026-11-28T01:20:03.315767Z"
-  },
-  "silverback-strategies": {
-    "company_name": "Silverback Strategies",
-    "score": 7,
-    "last_seen": "2026-11-28T15:14:06.533366Z"
-  },
-  "saviynt": {
-    "company_name": "Saviynt",
-    "score": 7,
-    "last_seen": "2026-11-28T15:14:06.533367Z"
-  },
-  "veeva-systems": {
-    "company_name": "Veeva Systems",
-    "score": 7,
-    "last_seen": "2026-11-28T15:14:06.533363Z"
-  },
-  "jobgether": {
-    "company_name": "Jobgether",
-    "score": 7,
-    "last_seen": "2026-11-28T15:14:06.533371Z"
-  },
-  "oscar-health": {
-    "company_name": "Oscar Health",
-    "score": 6,
-    "last_seen": "2026-11-26T01:37:24.501519Z"
-  },
-  "kaseya": {
-    "company_name": "Kaseya",
-    "score": 6,
-    "last_seen": "2026-11-28T01:20:03.315777Z"
   },
   "lastpass": {
     "company_name": "LastPass",
@@ -154,49 +164,39 @@
     "score": 6,
     "last_seen": "2026-11-28T01:20:03.315805Z"
   },
-  "agiloft": {
-    "company_name": "agiloft",
+  "vultr": {
+    "company_name": "Vultr",
     "score": 6,
-    "last_seen": "2026-11-28T15:14:06.533361Z"
+    "last_seen": "2026-11-28T23:28:26.922189Z"
   },
-  "welo-data": {
-    "company_name": "Welo Data",
-    "score": 6,
-    "last_seen": "2026-11-28T15:14:06.533368Z"
+  "oscar-health": {
+    "company_name": "Oscar Health",
+    "score": 5,
+    "last_seen": "2026-11-26T01:37:24.501519Z"
+  },
+  "kaseya": {
+    "company_name": "Kaseya",
+    "score": 5,
+    "last_seen": "2026-11-28T01:20:03.315777Z"
   },
   "wellhub": {
     "company_name": "Wellhub",
-    "score": 6,
+    "score": 5,
     "last_seen": "2026-11-28T15:14:06.533329Z"
+  },
+  "truelogic": {
+    "company_name": "Truelogic",
+    "score": 5,
+    "last_seen": "2026-11-28T23:28:26.922176Z"
   },
   "carrot": {
     "company_name": "Carrot",
-    "score": 5,
+    "score": 4,
     "last_seen": "2026-11-26T01:37:24.501529Z"
   },
   "launchdarkly": {
     "company_name": "LaunchDarkly",
-    "score": 5,
+    "score": 4,
     "last_seen": "2026-11-26T01:37:24.501530Z"
-  },
-  "stackadapt": {
-    "company_name": "StackAdapt",
-    "score": 5,
-    "last_seen": "2026-11-28T15:14:06.533339Z"
-  },
-  "vultr": {
-    "company_name": "Vultr",
-    "score": 5,
-    "last_seen": "2026-11-28T15:14:06.533350Z"
-  },
-  "imerit-technology": {
-    "company_name": "iMerit Technology",
-    "score": 4,
-    "last_seen": "2026-11-14T12:48:16.018650Z"
-  },
-  "micro1": {
-    "company_name": "micro1",
-    "score": 4,
-    "last_seen": "2026-11-27T16:00:58.409403Z"
   }
 }
