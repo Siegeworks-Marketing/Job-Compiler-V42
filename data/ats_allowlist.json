@@ -2,27 +2,27 @@
   "coalition-technologies": {
     "company_name": "Coalition Technologies",
     "score": 15,
-    "last_seen": "2026-12-05T15:21:11.971476Z"
+    "last_seen": "2026-12-05T23:57:34.805432Z"
   },
   "lemonio": {
     "company_name": "Lemon.io",
     "score": 15,
-    "last_seen": "2026-12-05T15:21:11.971488Z"
+    "last_seen": "2026-12-05T23:57:34.805445Z"
   },
   "gitlab": {
     "company_name": "GitLab",
     "score": 15,
-    "last_seen": "2026-12-05T15:21:11.971519Z"
+    "last_seen": "2026-12-05T23:57:34.805481Z"
   },
   "grafana-labs": {
     "company_name": "Grafana Labs",
     "score": 15,
-    "last_seen": "2026-12-05T15:21:11.971551Z"
+    "last_seen": "2026-12-05T23:57:34.805513Z"
   },
   "saviynt": {
     "company_name": "Saviynt",
     "score": 15,
-    "last_seen": "2026-12-05T15:21:11.971553Z"
+    "last_seen": "2026-12-05T23:57:34.805515Z"
   },
   "everai": {
     "company_name": "EverAI",
@@ -32,7 +32,7 @@
   "trm-labs": {
     "company_name": "TRM Labs",
     "score": 15,
-    "last_seen": "2026-12-05T15:21:11.971545Z"
+    "last_seen": "2026-12-05T23:57:34.805507Z"
   },
   "elevenlabs": {
     "company_name": "ElevenLabs",
@@ -51,133 +51,103 @@
   },
   "spotify": {
     "company_name": "Spotify",
-    "score": 10,
-    "last_seen": "2026-12-05T15:21:11.971560Z"
+    "score": 11,
+    "last_seen": "2026-12-05T23:57:34.805520Z"
   },
   "abnormal": {
     "company_name": "Abnormal",
-    "score": 9,
-    "last_seen": "2026-12-05T15:21:11.971547Z"
+    "score": 10,
+    "last_seen": "2026-12-05T23:57:34.805509Z"
   },
   "angeheuert-gmbh": {
     "company_name": "ANGEHEUERT GmbH",
+    "score": 10,
+    "last_seen": "2026-12-05T23:57:34.805479Z"
+  },
+  "clickhouse": {
+    "company_name": "ClickHouse",
     "score": 9,
-    "last_seen": "2026-12-05T15:21:11.971517Z"
+    "last_seen": "2026-12-05T23:57:34.805492Z"
   },
   "agiloft": {
     "company_name": "agiloft",
-    "score": 8,
+    "score": 7,
     "last_seen": "2026-12-01T08:39:20.093435Z"
   },
   "ping-identity": {
     "company_name": "Ping Identity",
-    "score": 8,
+    "score": 7,
     "last_seen": "2026-12-03T14:39:54.437020Z"
   },
   "nielseniq": {
     "company_name": "NielsenIQ",
-    "score": 8,
+    "score": 7,
     "last_seen": "2026-12-03T14:39:54.437092Z"
-  },
-  "clickhouse": {
-    "company_name": "ClickHouse",
-    "score": 8,
-    "last_seen": "2026-12-05T15:21:11.971529Z"
   },
   "kyra": {
     "company_name": "Kyra",
-    "score": 7,
+    "score": 6,
     "last_seen": "2026-12-05T05:25:35.886882Z"
   },
   "silverback-strategies": {
     "company_name": "Silverback Strategies",
-    "score": 7,
+    "score": 6,
     "last_seen": "2026-11-28T23:28:26.922205Z"
   },
   "aethercore": {
     "company_name": "AetherCore",
-    "score": 7,
+    "score": 6,
     "last_seen": "2026-12-05T15:21:11.971562Z"
   },
   "aker-systems": {
     "company_name": "Aker Systems",
-    "score": 7,
+    "score": 6,
     "last_seen": "2026-12-05T15:21:11.971511Z"
+  },
+  "twilio": {
+    "company_name": "Twilio",
+    "score": 6,
+    "last_seen": "2026-12-05T23:57:34.805511Z"
+  },
+  "lingaro": {
+    "company_name": "Lingaro",
+    "score": 6,
+    "last_seen": "2026-12-05T23:57:34.805462Z"
   },
   "welo-global": {
     "company_name": "Welo Global",
-    "score": 6,
+    "score": 5,
     "last_seen": "2026-12-03T14:39:54.437024Z"
   },
   "crosscountry-consulting": {
     "company_name": "CrossCountry Consulting",
-    "score": 6,
+    "score": 5,
     "last_seen": "2026-12-04T09:53:30.469095Z"
   },
   "finch": {
     "company_name": "Finch",
-    "score": 6,
-    "last_seen": "2026-12-04T09:53:30.469097Z"
-  },
-  "truelogic-software": {
-    "company_name": "Truelogic Software",
     "score": 5,
-    "last_seen": "2026-12-03T14:39:54.437113Z"
+    "last_seen": "2026-12-04T09:53:30.469097Z"
   },
   "cribl": {
     "company_name": "Cribl",
     "score": 5,
     "last_seen": "2026-11-27T01:35:43.126686Z"
   },
-  "twilio": {
-    "company_name": "Twilio",
-    "score": 5,
-    "last_seen": "2026-12-05T15:21:11.971549Z"
-  },
-  "lingaro": {
-    "company_name": "Lingaro",
-    "score": 5,
-    "last_seen": "2026-12-05T15:21:11.971491Z"
-  },
-  "jobgether": {
-    "company_name": "Jobgether",
-    "score": 4,
-    "last_seen": "2026-11-30T00:01:01.838910Z"
-  },
-  "welo-data": {
-    "company_name": "Welo Data",
-    "score": 4,
-    "last_seen": "2026-11-30T18:22:06.325878Z"
-  },
   "nebius": {
     "company_name": "Nebius",
-    "score": 4,
-    "last_seen": "2026-12-02T10:08:39.559678Z"
+    "score": 5,
+    "last_seen": "2026-12-05T23:57:34.805448Z"
   },
-  "intuitive": {
-    "company_name": "Intuitive",
-    "score": 4,
-    "last_seen": "2026-12-03T14:39:54.437109Z"
+  "amplemarket": {
+    "company_name": "Amplemarket",
+    "score": 5,
+    "last_seen": "2026-12-05T23:57:34.805473Z"
   },
-  "snowflake": {
-    "company_name": "Snowflake",
+  "truelogic-software": {
+    "company_name": "Truelogic Software",
     "score": 4,
-    "last_seen": "2026-12-03T14:39:54.437107Z"
-  },
-  "abbvie": {
-    "company_name": "AbbVie",
-    "score": 4,
-    "last_seen": "2026-12-02T10:08:39.559702Z"
-  },
-  "btse": {
-    "company_name": "BTSE",
-    "score": 4,
-    "last_seen": "2026-12-05T05:25:35.886885Z"
-  },
-  "thrill-labs": {
-    "company_name": "Thrill Labs",
-    "score": 4,
-    "last_seen": "2026-12-05T05:25:35.886887Z"
+    "last_seen": "2026-12-03T14:39:54.437113Z"
   },
   "reddit": {
     "company_name": "Reddit",
@@ -189,14 +159,44 @@
     "score": 4,
     "last_seen": "2026-11-27T01:35:43.126689Z"
   },
-  "amplemarket": {
-    "company_name": "Amplemarket",
-    "score": 4,
-    "last_seen": "2026-12-05T15:21:11.971503Z"
-  },
-  "dropbox": {
-    "company_name": "Dropbox",
+  "jobgether": {
+    "company_name": "Jobgether",
     "score": 3,
-    "last_seen": "2026-11-27T16:00:58.409399Z"
+    "last_seen": "2026-11-30T00:01:01.838910Z"
+  },
+  "welo-data": {
+    "company_name": "Welo Data",
+    "score": 3,
+    "last_seen": "2026-11-30T18:22:06.325878Z"
+  },
+  "intuitive": {
+    "company_name": "Intuitive",
+    "score": 3,
+    "last_seen": "2026-12-03T14:39:54.437109Z"
+  },
+  "snowflake": {
+    "company_name": "Snowflake",
+    "score": 3,
+    "last_seen": "2026-12-03T14:39:54.437107Z"
+  },
+  "abbvie": {
+    "company_name": "AbbVie",
+    "score": 3,
+    "last_seen": "2026-12-02T10:08:39.559702Z"
+  },
+  "btse": {
+    "company_name": "BTSE",
+    "score": 3,
+    "last_seen": "2026-12-05T05:25:35.886885Z"
+  },
+  "thrill-labs": {
+    "company_name": "Thrill Labs",
+    "score": 3,
+    "last_seen": "2026-12-05T05:25:35.886887Z"
+  },
+  "temporal-technologies": {
+    "company_name": "Temporal Technologies",
+    "score": 3,
+    "last_seen": "2026-12-05T23:57:34.805463Z"
   }
 }
