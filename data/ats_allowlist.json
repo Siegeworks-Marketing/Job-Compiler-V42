@@ -2,12 +2,12 @@
   "coalition-technologies": {
     "company_name": "Coalition Technologies",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101378Z"
+    "last_seen": "2026-12-28T15:16:31.627045Z"
   },
   "gitlab": {
     "company_name": "GitLab",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101433Z"
+    "last_seen": "2026-12-28T15:16:31.627051Z"
   },
   "clickhouse": {
     "company_name": "ClickHouse",
@@ -22,27 +22,27 @@
   "nvidia": {
     "company_name": "NVIDIA",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101439Z"
+    "last_seen": "2026-12-28T15:16:31.627081Z"
   },
   "thomson-reuters": {
     "company_name": "Thomson Reuters",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101429Z"
+    "last_seen": "2026-12-28T15:16:31.627075Z"
   },
   "unisys": {
     "company_name": "Unisys",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101452Z"
+    "last_seen": "2026-12-28T15:16:31.627091Z"
   },
   "crowdstrike": {
     "company_name": "CrowdStrike",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101425Z"
+    "last_seen": "2026-12-28T15:16:31.627073Z"
   },
   "cdw": {
     "company_name": "CDW",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101448Z"
+    "last_seen": "2026-12-28T15:16:31.627088Z"
   },
   "red-hat": {
     "company_name": "Red Hat",
@@ -52,96 +52,116 @@
   "eversana": {
     "company_name": "EVERSANA",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101461Z"
+    "last_seen": "2026-12-28T15:16:31.627096Z"
   },
   "zoom": {
     "company_name": "Zoom",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101454Z"
+    "last_seen": "2026-12-28T15:16:31.627092Z"
   },
   "syneos-health": {
     "company_name": "Syneos Health",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101431Z"
+    "last_seen": "2026-12-28T15:16:31.627077Z"
   },
   "reddit": {
     "company_name": "Reddit",
     "score": 15,
-    "last_seen": "2026-12-28T03:52:32.101463Z"
+    "last_seen": "2026-12-28T15:16:31.627097Z"
   },
   "vultr": {
     "company_name": "Vultr",
-    "score": 13,
-    "last_seen": "2026-12-28T03:52:32.101441Z"
+    "score": 14,
+    "last_seen": "2026-12-28T15:16:31.627082Z"
   },
   "think-ahead": {
     "company_name": "Think Ahead",
-    "score": 12,
-    "last_seen": "2026-12-28T03:52:32.101447Z"
+    "score": 13,
+    "last_seen": "2026-12-28T15:16:31.627086Z"
   },
   "bjak": {
     "company_name": "BJAK",
-    "score": 11,
-    "last_seen": "2026-12-27T12:25:55.306170Z"
+    "score": 12,
+    "last_seen": "2026-12-28T15:16:31.627060Z"
   },
   "hard-rock-digital": {
     "company_name": "Hard Rock Digital",
-    "score": 11,
-    "last_seen": "2026-12-28T03:52:32.101435Z"
+    "score": 12,
+    "last_seen": "2026-12-28T15:16:31.627078Z"
+  },
+  "oportun": {
+    "company_name": "Oportun",
+    "score": 6,
+    "last_seen": "2026-12-28T15:16:31.627074Z"
+  },
+  "xsolla": {
+    "company_name": "Xsolla",
+    "score": 6,
+    "last_seen": "2026-12-28T15:16:31.627080Z"
+  },
+  "mixpanel": {
+    "company_name": "Mixpanel",
+    "score": 6,
+    "last_seen": "2026-12-28T15:16:31.627084Z"
+  },
+  "lattice": {
+    "company_name": "Lattice",
+    "score": 6,
+    "last_seen": "2026-12-28T15:16:31.627085Z"
   },
   "mind-computing": {
     "company_name": "Mind Computing",
-    "score": 6,
+    "score": 5,
     "last_seen": "2026-12-26T21:20:32.601683Z"
   },
   "ao-central": {
     "company_name": "AO Central",
-    "score": 6,
+    "score": 5,
     "last_seen": "2026-12-27T03:18:05.305966Z"
   },
   "nebius": {
     "company_name": "Nebius",
-    "score": 6,
+    "score": 5,
     "last_seen": "2026-12-27T12:25:55.306196Z"
-  },
-  "oportun": {
-    "company_name": "Oportun",
-    "score": 5,
-    "last_seen": "2026-12-28T03:52:32.101427Z"
-  },
-  "xsolla": {
-    "company_name": "Xsolla",
-    "score": 5,
-    "last_seen": "2026-12-28T03:52:32.101437Z"
-  },
-  "mixpanel": {
-    "company_name": "Mixpanel",
-    "score": 5,
-    "last_seen": "2026-12-28T03:52:32.101443Z"
-  },
-  "lattice": {
-    "company_name": "Lattice",
-    "score": 5,
-    "last_seen": "2026-12-28T03:52:32.101445Z"
   },
   "celonis": {
     "company_name": "celonis",
     "score": 5,
     "last_seen": "2026-12-28T03:52:32.101423Z"
   },
+  "camunda": {
+    "company_name": "Camunda",
+    "score": 4,
+    "last_seen": "2026-12-28T15:16:31.627070Z"
+  },
+  "rise8": {
+    "company_name": "Rise8",
+    "score": 4,
+    "last_seen": "2026-12-28T15:16:31.627053Z"
+  },
+  "boulevard": {
+    "company_name": "Boulevard",
+    "score": 4,
+    "last_seen": "2026-12-28T15:16:31.627061Z"
+  },
+  "field-nation": {
+    "company_name": "Field Nation",
+    "score": 4,
+    "last_seen": "2026-12-28T15:16:31.627099Z"
+  },
   "digital-career-institute": {
     "company_name": "Digital Career Institute",
-    "score": 4,
+    "score": 3,
     "last_seen": "2026-12-26T21:20:32.601686Z"
   },
   "mindrift": {
     "company_name": "Mindrift",
-    "score": 4,
+    "score": 3,
     "last_seen": "2026-12-27T12:25:55.306248Z"
   },
   "toptal": {
     "company_name": "Toptal",
-    "score": 4,
+    "score": 3,
     "last_seen": "2026-12-27T21:49:46.187578Z"
   },
   "ping-identity": {
@@ -149,54 +169,34 @@
     "score": 3,
     "last_seen": "2026-12-27T12:25:55.306173Z"
   },
-  "motional": {
-    "company_name": "Motional",
-    "score": 3,
-    "last_seen": "2026-12-28T03:52:32.101407Z"
-  },
-  "teamsnap": {
-    "company_name": "TeamSnap",
-    "score": 3,
-    "last_seen": "2026-12-28T03:52:32.101409Z"
-  },
   "instacart": {
     "company_name": "Instacart",
     "score": 3,
     "last_seen": "2026-12-28T03:52:32.101411Z"
   },
-  "camunda": {
-    "company_name": "Camunda",
+  "huntress": {
+    "company_name": "Huntress",
     "score": 3,
-    "last_seen": "2026-12-28T03:52:32.101421Z"
+    "last_seen": "2026-12-28T15:16:31.627064Z"
+  },
+  "supabase": {
+    "company_name": "Supabase",
+    "score": 3,
+    "last_seen": "2026-12-28T15:16:31.627065Z"
+  },
+  "motional": {
+    "company_name": "Motional",
+    "score": 2,
+    "last_seen": "2026-12-28T03:52:32.101407Z"
+  },
+  "teamsnap": {
+    "company_name": "TeamSnap",
+    "score": 2,
+    "last_seen": "2026-12-28T03:52:32.101409Z"
   },
   "clera": {
     "company_name": "Clera",
-    "score": 3,
+    "score": 2,
     "last_seen": "2026-12-28T03:52:32.101467Z"
-  },
-  "charlie-health": {
-    "company_name": "Charlie Health",
-    "score": 2,
-    "last_seen": "2026-12-27T21:49:46.187560Z"
-  },
-  "oscar": {
-    "company_name": "Oscar",
-    "score": 2,
-    "last_seen": "2026-12-27T21:49:46.187566Z"
-  },
-  "zscaler": {
-    "company_name": "Zscaler",
-    "score": 2,
-    "last_seen": "2026-12-27T21:49:46.187577Z"
-  },
-  "spyrosoft-ltd": {
-    "company_name": "Spyrosoft Ltd",
-    "score": 2,
-    "last_seen": "2026-12-27T21:49:46.187616Z"
-  },
-  "openai": {
-    "company_name": "OpenAI",
-    "score": 2,
-    "last_seen": "2026-12-28T03:52:32.101385Z"
   }
 }
